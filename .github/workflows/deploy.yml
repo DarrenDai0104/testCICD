@@ -22,7 +22,7 @@ jobs:
 
       - name: Basic HTML syntax / link sanity check
         run: |
-          python3 -c "from html.parser import HTMLParser; p=HTMLParser(); p.feed(open('pages/hello_world.html', encoding='utf-8').read())"
+          python3 -c "from html.parser import HTMLParser; p=HTMLParser(); p.feed(open('pages/index.html', encoding='utf-8').read())"
 
   deploy:
     needs: ci
