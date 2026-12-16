@@ -17,8 +17,8 @@ jobs:
 
       - name: Check required files exist
         run: |
-          test -f pages/hello_world.html
-          test -s pages/hello_world.html
+          test -f pages/index.html
+          test -s pages/index.html
 
       - name: Basic HTML syntax / link sanity check
         run: |
