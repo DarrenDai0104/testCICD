@@ -12,11 +12,11 @@ jobs:
               uses: actions/checkout@v7
 
             - name: Ruff Check
-              uses: astral-sh/ruff-action@v3
+              uses: astral-sh/ruff-action@v4.1.0
               with:
                 args: "check"
 
             - name: Ruff Formatter Check
-              uses: astral-sh/ruff-action@v3
+              uses: astral-sh/ruff-action@v4.1.0
               with:
                 args: "format --check"
