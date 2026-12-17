@@ -1,0 +1,22 @@
+name: Python PEP 8 Check
+
+on:
+    pull_request:
+        branches:
+            - main
+jobs:
+    code_style_check:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v7
+
+            - name: Ruff Check
+              uses: astral-sh/ruff-action@v3
+              with:
+                args: "check"
+
+            - name: Ruff Formatter Check
+              uses: astral-sh/ruff-action@v3
+              with:
+                args: "format --check"
