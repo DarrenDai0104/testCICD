@@ -12,7 +12,7 @@ class PythonClass:
 def main():
     pythonClass = PythonClass()
     answer = pythonClass.add_function()
-    print(f'answer: {answer}')
+    print(f"answer: {answer}")
 
 
 if __name__ == "__main__":
