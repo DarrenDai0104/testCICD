@@ -6,7 +6,7 @@ class PythonClass:
 
     def add_function(self):
         add_num = self.v1 + self.v2
-        return add_num
+        return add_num + add_num + add_num
 
 
 def main():
